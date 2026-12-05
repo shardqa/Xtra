@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kick_channel_hint">Nome ou URL do canal</string>
+    <string name="kick_open_channel">Abrir canal</string>
+    <string name="kick_channel_invalid">Informe um canal válido com pelo menos 3 caracteres</string>
+    <string name="kick_channel_offline">Canal fora do ar</string>
+    <string name="kick_channel_not_found">Canal não encontrado</string>
+    <string name="kick_player_loading">Carregando transmissão</string>
+    <string name="kick_player_invalid_channel">Canal não informado.</string>
+    <string name="kick_player_offline">Canal offline ou sem transmissão</string>
+    <string name="kick_player_no_url">Canal offline ou sem transmissão</string>
+    <string name="kick_player_load_error">Não foi possível carregar o canal.</string>
+    <string name="kick_player_playback_error">Não foi possível reproduzir a transmissão.</string>
+    <string name="kick_player_ended">A transmissão terminou.</string>
+    <string name="kick_player_retry">Tentar de novo</string>
+    <string name="kick_empty">Nenhuma transmissão encontrada</string>
+    <string name="kick_load_error">Não foi possível carregar as transmissões</string>
+    <string name="kick_more">Mais transmissões</string>
+    <string name="kick_back">Voltar</string>
+    <string name="kick_offline">Offline</string>
+    <string name="kick_viewers">%1$s espectadores</string>
+</resources>

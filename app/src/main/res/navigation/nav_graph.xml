@@ -5,6 +5,10 @@
     app:startDestination="@id/rootTopFragment">
 
     <fragment
+        android:id="@+id/kickFragment"
+        android:name="com.github.andreyasadchy.xtra.kick.KickFragment" />
+
+    <fragment
         android:id="@+id/rootGamesFragment"
         android:name="com.github.andreyasadchy.xtra.ui.games.GamesFragment">
         <argument

@@ -1136,7 +1136,7 @@ class MainActivity : AppCompatActivity() {
             if (!prefs.getBoolean(C.UI_THEME_BOTTOM_NAV_COLOR, true) && prefs.getBoolean(C.UI_THEME_MATERIAL3, true)) {
                 setBackgroundColor(MaterialColors.getColor(this, com.google.android.material.R.attr.colorSurface))
             }
-            if (tabList.any { it.split(':')[2] != "0" }) {
+            run {
                 tabList.forEach {
                     val split = it.split(':')
                     val key = split[0]
@@ -1162,9 +1162,8 @@ class MainActivity : AppCompatActivity() {
                         }
                     }
                 }
-            } else {
-                binding.navBarContainer.visibility = View.GONE
             }
+            menu.add(Menu.NONE, R.id.kickFragment, Menu.NONE, "Kick").setIcon(R.drawable.ic_trending_up_black_24dp)
             setupWithNavController(navController)
             setOnItemSelectedListener {
                 NavigationUI.onNavDestinationSelected(it, navController)

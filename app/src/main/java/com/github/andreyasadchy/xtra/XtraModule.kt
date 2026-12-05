@@ -8,6 +8,7 @@ import android.util.Log
 import androidx.room.Room
 import androidx.room.migration.Migration
 import com.github.andreyasadchy.xtra.db.AppDatabase
+import com.github.andreyasadchy.xtra.kick.KickRepository
 import com.github.andreyasadchy.xtra.repository.AuthRepository
 import com.github.andreyasadchy.xtra.repository.BookmarksRepository
 import com.github.andreyasadchy.xtra.repository.ChannelSortRepository
@@ -306,6 +307,10 @@ class XtraModule(application: Application) {
 
     val helixRepository by lazy {
         HelixRepository(httpEngine, cronetEngine, cronetExecutor, okHttpClient, json)
+    }
+
+    val kickRepository by lazy {
+        KickRepository.create(okHttpClient.value, json)
     }
 
     val localChannelFollowsRepository by lazy {
